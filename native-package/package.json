@@ -1,6 +1,7 @@
 {
   "name": "react-native-activity-feed",
   "version": "1.1.1",
+  "description": "Feeds v2 (legacy) React Native components, no longer maintained. For Feeds v3, use @stream-io/feeds-react-native-sdk.",
   "license": "BSD-3-Clause",
   "author": {
     "company": "Stream.io Inc"
